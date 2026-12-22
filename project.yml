@@ -1,0 +1,25 @@
+name: Calculator
+options:
+  bundleIdPrefix: com.pikuneko
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Calculator:
+    type: application
+    platform: iOS
+    sources: [Calculator]
+    info:
+      path: Calculator/Info.plist
+      properties:
+        CFBundleDisplayName: 電卓
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pikuneko.calculator
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: false
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
